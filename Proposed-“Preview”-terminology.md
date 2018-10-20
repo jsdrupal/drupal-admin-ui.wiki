@@ -7,7 +7,7 @@ Note: This was originally written up for a client with similar concerns about pr
 That separation presents a challenge: how can editors and producers preview their work before it goes live? Solving it with the new system requires clearly identifying what we mean when we say "preview". In this document, we're going to be covering three specific use cases.
 
 1. **Review:** Allow editors and producers to examine the copy, assets, relationships, tags, etc. for a piece of content in a presentation-neutral form, to ensure that there are no errors. ("Does this episode have its full cast list," "Is this movie event scheduled for the right day," etc.)
-2. **Content Preview:** Allow editors and producers to see how a particular entity will appear when published on a particular platform. ("How will this show appear on a Roku," "How will this blog post look on mobile web," etc.)
+2. **Content Preview:** Allow editors and producers to see how a particular entity will appear when published on a particular platform. ("How will this show appear on a Roku," "How will this blog post look on mobile web," etc.) (Note: for our purposes this probably means per display mode rather than per platform)
 3. **Publishing Preview:** Allow editors and producers to review how a given platform (Roku, web, app, etc) will appear at a particular time in the future. ("What will the front page look like on Monday," etc.)
 
 # Review
@@ -15,6 +15,8 @@ That separation presents a challenge: how can editors and producers preview thei
 Reviewing content in the CMS for accuracy and completeness, without regards to its presentation or appearance, will be baked into the CMS. The "View" state of any given piece of content should be optimized for this task: it should present the data on each entity consistently and clearly, with an eye towards skimming.
 
 # Content and Publishing Preview
+
+(Note: this section outlines the solution for a totally decoupled publishing platform; we don’t need this level of separation but the general philosophy may dovetail with the ongoing “workspaces” stuff that’s going on in core) 
 
 Both forms of "true preview" will be difficult, if not impossible, to accomplish inside the CMS itself. Since all content will pass through the content API before being shown to the public, the CMS itself doesn't know what the final presentation will be.
 

@@ -2,7 +2,7 @@ Note: This was originally written up for a client with similar concerns about pr
 
 —
 
-(CLIENT’S) CMS is designed to operate as a "decoupled" content publishing system. Although the first publishing platforms that will use it are web sites, the same system will ultimately supply the content for web content on mobile and desktop, settop devices, mobile and tablet apps, partner content feeds, and more. To accomplish this, the CMS used to manage PubCentral content will be completely separated from the system that generates public-facing web pages.
+(CLIENT’S) CMS is designed to operate as a "decoupled" content publishing system. Although the first publishing platforms that will use it are web sites, the same system will ultimately supply the content for web content on mobile and desktop, settop devices, mobile and tablet apps, partner content feeds, and more. To accomplish this, the CMS used to manage content will be completely separated from the system that generates public-facing web pages.
 
 That separation presents a challenge: how can editors and producers preview their work before it goes live? Solving it with the new system requires clearly identifying what we mean when we say "preview". In this document, we're going to be covering three specific use cases.
 

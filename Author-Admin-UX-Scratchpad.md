@@ -1,8 +1,8 @@
 
 
 ## High Level Problem Areas
-- Previewing work in progress
-- Content Type Selection
+- Previewing work in progress (lots of ways to slice this, but it's a consistent frustration)
+- Content Type Selection (On sites with more than a few types, many authors are unsure which is the right one — and they often just pick the simplest one, regardless of its appropriateness)
 - Managing Hierarchy/Organization
 - Managing clusters of linked nodes, finding nodes you want to link
 - Making the same change to many things at once
